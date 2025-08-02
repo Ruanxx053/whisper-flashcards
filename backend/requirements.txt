@@ -1,0 +1,7 @@
+fastapi==0.116.1
+uvicorn[standard]==0.32.1
+openai==1.52.4
+yt-dlp==2024.12.13
+genanki==0.13.1
+python-multipart==0.0.20
+pydantic==2.10.4 
