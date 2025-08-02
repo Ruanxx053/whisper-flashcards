@@ -1,0 +1,18 @@
+<button id="btn">生成 Anki 卡片</button>
+<script>
+document.getElementById("btn").onclick = () => {
+  const url = location.href;
+  fetch("http://localhost:8000/generate", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ url }),
+  })
+    .then((r) => r.blob())
+    .then((b) => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(b);
+      a.download = "deck.apkg";
+      a.click();
+    });
+};
+</script> 

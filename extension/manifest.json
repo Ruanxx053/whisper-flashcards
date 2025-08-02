@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "Whisper-Flashcards",
+  "action": { "default_popup": "popup.html" },
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["*://www.youtube.com/*", "*://www.bilibili.com/*"]
+} 
